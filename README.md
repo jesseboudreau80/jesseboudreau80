@@ -1,55 +1,29 @@
 # Jesse Boudreau
 
-**Builder. AI Systems Architect. Compliance & Operations Leader.**
+`// builder · operator · developer`
 
-I design and build AI-powered platforms with a focus on **governance, auditability, and real-world operational use** — not demos. My work spans regulated industries where AI mistakes have real consequences, so everything I build has operator approval workflows, audit trails, and human-in-the-loop controls by default.
+**I build things that actually work.**
 
----
+20+ years in operations and compliance, including compliance across 150+ pet care and veterinary locations, before I wrote a line of production code. Now I build AI systems, autonomous trading infrastructure and developer tools, and they all run in production. Based in Greensboro, NC. Building in public.
 
-## What I Build
+## What's running now
 
-### 🛡️ Aegis — AI Governance & Orchestration Platform
-The operating system for governed AI work. Multi-agent coordination, skill execution, operator approval gates, and full audit logging. Built for teams that need AI to be accountable, not just fast.
-- [aegis-lite](https://github.com/jesseboudreau80/aegis-lite) — Open-source core
+- **Praxis + Quant Lab:** an autonomous crypto trading system. It runs 100 strategies at once, and an AI director moves capital toward the ones performing live. Real money, with a public dashboard where every trade, fee and loss is visible.
+- **Aegis:** an AI governance platform. Every action goes through policy checks, approval gates and an audit trail. The open-source core is **Aegis Lite**.
+- **Iris:** scans any website and builds an AI concierge with chat and booking, embedded with one line of code.
+- **Plutus:** a DIY credit education platform with guided disputes, score tools and AI coaching.
+- **Kleos:** a governed content engine where everything goes propose → approve → publish, with a full audit trail.
+- **AI Regs:** a live tracker of AI regulation worldwide.
+- **TORRGLEN / JB Performance Lab:** golf and human-performance coaching, backed by its own software.
 
-### 🐾 Pet & Veterinary Intelligence
-AI tools built specifically for the pet services and veterinary industry:
-- [PetVetRegs](https://github.com/jesseboudreau80/PetVetRegs) — Pet care regulation reference across all 50 U.S. states
-- [BarkMind](https://github.com/jesseboudreau80/BarkMind) — Open-source canine behavioral intelligence dataset
-- [PackGuardian](https://github.com/jesseboudreau80/PackGuardian) — OSHA compliance tracker for pet facilities
+## How I build
 
-### ⚖️ Regulatory Intelligence
-- [ai-regs](https://github.com/jesseboudreau80/ai-regs) — Live tracker for global AI regulation and compliance frameworks
-- [ReguLinteL](https://github.com/jesseboudreau80/ReguLinteL) — AI-powered regulatory change scanner by industry
-- [LP-VEE-Core](https://github.com/jesseboudreau80/LP-VEE-Core) — Compliance automation engine for document intelligence and renewal orchestration
+- **Stack:** Python, FastAPI, Flask, Next.js, TypeScript, PostgreSQL, SQLite
+- **AI:** multi-agent orchestration, LLM routing, governed tool use
+- **Infra:** self-hosted, behind Cloudflare Tunnels and systemd
 
-### 🛠️ Platforms & Tools
-- [ResellerOS](https://github.com/jesseboudreau80/ResellerOS) — AI platform for thrift and resale businesses
-- [CloverQuest](https://github.com/jesseboudreau80/cloverquest) — Gamified rewards platform
-- [JBFastMVP](https://github.com/jesseboudreau80/JBFastMVP) — Rapid MVP scaffolding for Next.js + FastAPI stacks
-- [USA50-map-template](https://github.com/jesseboudreau80/USA50-map-template) — Reusable 50-state U.S. map component
+**Principles:** systems over shortcuts. Humans approve, AI executes. Every action is logged. Ship it real.
 
 ---
 
-## How I Build
-
-**Stack:** Python · FastAPI · Next.js · TypeScript · PostgreSQL · Tailwind  
-**AI/Agents:** Multi-agent orchestration · RAG pipelines · LLM routing · Governed skill execution  
-**Infra:** Cloudflare Tunnels · systemd · nginx · self-hosted VPS
-
-**Principles:**
-- Governance from day one — audit trails, approval gates, append-only logs
-- Operator control over AI autonomy — humans approve, AI executes
-- Ship working software, not prototypes — everything runs in production
-
----
-
-## Background
-
-I'm a compliance and operations leader with 15+ years across regulated industries — building AI systems that work in the real world means understanding what "real world" actually looks like for teams under regulatory pressure.
-
-**Currently focused on:** Chief AI Officer roles and AI strategy consulting for regulated industries.
-
----
-
-🌍 [jesseboudreau.com](https://jesseboudreau.com) · 📫 jesse@jesseboudreau.com
+More at **[jesseboudreau.com](https://jesseboudreau.com)**
